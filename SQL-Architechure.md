@@ -1,4 +1,3 @@
-Welcome to the SQLDBA wiki!
 
 SQL Architecture 
 3 components:
